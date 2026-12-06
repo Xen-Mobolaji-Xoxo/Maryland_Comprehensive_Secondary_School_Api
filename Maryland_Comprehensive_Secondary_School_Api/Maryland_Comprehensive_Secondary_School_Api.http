@@ -1,0 +1,6 @@
+@Maryland_Comprehensive_Secondary_School_Api_HostAddress = http://localhost:5291
+
+GET {{Maryland_Comprehensive_Secondary_School_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
