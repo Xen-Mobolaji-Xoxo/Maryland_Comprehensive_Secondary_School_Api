@@ -1,4 +1,6 @@
 Maryland Comprehensive Secondary School API
+
+
 This project is a robust backend system designed to manage the complex operations of a large school. It handles everything from student academic records and teacher assignments to parent details and staff payroll, ensuring all data stays completely integrated.
 
 A standout feature is the custom security tool I engineered to solve a major database bottleneck. Standard GUIDs are memory-heavy and slow down indexing. My solution stores core records as fast, high-performance integers in the database, but automatically flips them into unique, scrambled combinations of characters—obfuscating them from public view while maintaining lightning-fast search speeds.
